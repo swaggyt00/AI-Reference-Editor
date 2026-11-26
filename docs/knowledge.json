@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-23T16:03:54+00:00",
+  "generated_at": "2026-11-26T15:23:20+00:00",
   "policy": "Curated technical resource index only; not a neural model fine-tuning dataset. No videos, images or scraped article bodies stored.",
   "sources": [
     {
@@ -26,9 +26,12 @@
         "Installation ​",
         "APIs ​",
         "License ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:34+00:00",
+      "checked_at": "2026-11-26T15:22:30+00:00",
       "status": "ok"
     },
     {
@@ -58,7 +61,7 @@
         "Rules ​",
         "See also ​"
       ],
-      "checked_at": "2026-11-23T16:03:35+00:00",
+      "checked_at": "2026-11-26T15:22:30+00:00",
       "status": "ok"
     },
     {
@@ -89,7 +92,7 @@
         "Example: CSS transform values v 4.0.472 ​",
         "Example: Discrete string values v 4.0.509 ​"
       ],
-      "checked_at": "2026-11-23T16:03:35+00:00",
+      "checked_at": "2026-11-26T15:22:30+00:00",
       "status": "ok"
     },
     {
@@ -115,9 +118,11 @@
         "Order of operations ​",
         "Credit ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:36+00:00",
+      "checked_at": "2026-11-26T15:22:31+00:00",
       "status": "ok"
     },
     {
@@ -136,12 +141,17 @@
       "mode": "reels",
       "implementation": "research_only",
       "online_title": "Captions | Remotion",
-      "online_description": "Learn how to add captions and subtitles to your Remotion videos.",
+      "online_description": "Process captions in TypeScript with the Caption type and style them with HTML and CSS.",
       "online_headings": [
         "Captions",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:37+00:00",
+      "checked_at": "2026-11-26T15:22:31+00:00",
       "status": "ok"
     },
     {
@@ -166,9 +176,11 @@
         "Return value ​",
         "Whitespace sensitivity ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:37+00:00",
+      "checked_at": "2026-11-26T15:22:31+00:00",
       "status": "ok"
     },
     {
@@ -192,9 +204,12 @@
         "Bar visualization ​",
         "Waveform visualization ​",
         "Working with large files ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:37+00:00",
+      "checked_at": "2026-11-26T15:22:31+00:00",
       "status": "ok"
     },
     {
@@ -219,9 +234,11 @@
         "Video techniques ​",
         "Audio techniques ​",
         "Formats and compatibility ​",
-        "API reference ​"
+        "API reference ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:38+00:00",
+      "checked_at": "2026-11-26T15:22:31+00:00",
       "status": "ok"
     },
     {
@@ -271,7 +288,7 @@
         "Dense Optical Flow in OpenCV"
       ],
       "checked_at": "2026-11-23T16:03:39+00:00",
-      "status": "ok"
+      "status": "unavailable"
     },
     {
       "id": "opencv-template",
@@ -296,7 +313,7 @@
         "Template Matching with Multiple Objects"
       ],
       "checked_at": "2026-11-23T16:03:40+00:00",
-      "status": "ok"
+      "status": "unavailable"
     },
     {
       "id": "gemini-video",
@@ -353,7 +370,7 @@
         "CameraMotionBlur and Trail ​",
         "See also ​"
       ],
-      "checked_at": "2026-11-23T16:03:40+00:00",
+      "checked_at": "2026-11-26T15:22:58+00:00",
       "status": "ok"
     },
     {
@@ -377,9 +394,13 @@
         "@remotion/animation-utils v 4.0.92",
         "Installation ​",
         "APIs ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company"
       ],
-      "checked_at": "2026-11-23T16:03:41+00:00",
+      "checked_at": "2026-11-26T15:22:58+00:00",
       "status": "ok"
     },
     {
@@ -408,7 +429,7 @@
         "Animation helpers ​",
         "Full projects ​"
       ],
-      "checked_at": "2026-11-23T16:03:41+00:00",
+      "checked_at": "2026-11-26T15:22:59+00:00",
       "status": "ok"
     },
     {
@@ -426,18 +447,18 @@
       "mode": "reference",
       "implementation": "research_only",
       "online_title": "Displaying captions | Remotion",
-      "online_description": "This guide explains how to display captions in Remotion, assuming you already have captions in the Caption format - see Transcribing audio for how to generate them.",
+      "online_description": "See importing and transcribing captions first to see how to produce captions.",
       "online_headings": [
         "Displaying captions",
-        "Fetching captions ​",
-        "Creating pages ​",
-        "Rendering with Sequences ​",
-        "Rendering a caption page ​",
-        "Full example ​",
+        "Make captions editable in Studio v 4.0.536 ​",
+        "Splitting and changing speed of clips ​",
         "Next steps ​",
-        "See also ​"
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company"
       ],
-      "checked_at": "2026-11-23T16:03:41+00:00",
+      "checked_at": "2026-11-26T15:22:59+00:00",
       "status": "ok"
     },
     {
@@ -464,7 +485,7 @@
         "References"
       ],
       "checked_at": "2026-11-23T16:03:41+00:00",
-      "status": "ok"
+      "status": "unavailable"
     },
     {
       "id": "remotion-editor-features",
@@ -493,7 +514,7 @@
         "Playback ​",
         "Canvas ​"
       ],
-      "checked_at": "2026-11-23T16:03:42+00:00",
+      "checked_at": "2026-11-26T15:23:11+00:00",
       "status": "ok"
     },
     {
@@ -512,9 +533,14 @@
       "online_headings": [
         "@remotion/captions v 4.0.216",
         "APIs ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:42+00:00",
+      "checked_at": "2026-11-26T15:23:11+00:00",
       "status": "ok"
     },
     {
@@ -536,9 +562,11 @@
         "Effect resolution v 4.0.536 ​",
         "Effects ​",
         "Creating custom effects ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:42+00:00",
+      "checked_at": "2026-11-26T15:23:11+00:00",
       "status": "ok"
     },
     {
@@ -558,9 +586,13 @@
         "@remotion/fonts",
         "Installation ​",
         "APIs ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company"
       ],
-      "checked_at": "2026-11-23T16:03:42+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -586,7 +618,7 @@
         "License ​",
         "See also ​"
       ],
-      "checked_at": "2026-11-23T16:03:43+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -605,9 +637,13 @@
         "@remotion/media",
         "ProRes ​",
         "Components ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company"
       ],
-      "checked_at": "2026-11-23T16:03:43+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -626,9 +662,14 @@
       "online_headings": [
         "@remotion/media-utils",
         "APIs ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:43+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -648,9 +689,14 @@
       "online_headings": [
         "@remotion/motion-blur v 3.2.31",
         "Components ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:43+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -670,9 +716,12 @@
         "Installation ​",
         "Server-side rendering examples ​",
         "Available functions ​",
-        "What's the difference between renderMedia() and renderFrames() ? ​"
+        "What's the difference between renderMedia() and renderFrames() ? ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:44+00:00",
+      "checked_at": "2026-11-26T15:23:12+00:00",
       "status": "ok"
     },
     {
@@ -692,9 +741,14 @@
       "online_headings": [
         "@remotion/rounded-text-box v 4.0.360",
         "APIs ​",
-        "License ​"
+        "License ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:44+00:00",
+      "checked_at": "2026-11-26T15:23:13+00:00",
       "status": "ok"
     },
     {
@@ -720,7 +774,7 @@
         "Compatibility ​",
         "See also ​"
       ],
-      "checked_at": "2026-11-23T16:03:44+00:00",
+      "checked_at": "2026-11-26T15:23:13+00:00",
       "status": "ok"
     },
     {
@@ -743,9 +797,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:44+00:00",
+      "checked_at": "2026-11-26T15:23:13+00:00",
       "status": "ok"
     },
     {
@@ -770,9 +827,11 @@
         "Return value ​",
         "Types ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:44+00:00",
+      "checked_at": "2026-11-26T15:23:13+00:00",
       "status": "ok"
     },
     {
@@ -791,9 +850,14 @@
       "online_headings": [
         "Timings",
         "Available timings ​",
-        "Getting the duration of a timing ​"
+        "Getting the duration of a timing ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:45+00:00",
+      "checked_at": "2026-11-26T15:23:13+00:00",
       "status": "ok"
     },
     {
@@ -811,9 +875,14 @@
       "online_description": "A presentation together with a timing forms a transition.",
       "online_headings": [
         "Presentations",
-        "Table of contents ​"
+        "Table of contents ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company",
+        "More"
       ],
-      "checked_at": "2026-11-23T16:03:45+00:00",
+      "checked_at": "2026-11-26T15:23:14+00:00",
       "status": "ok"
     },
     {
@@ -836,9 +905,10 @@
         "Model hosting ​",
         "APIs ​",
         "Requirements ​",
-        "License ​"
+        "License ​",
+        "Remotion"
       ],
-      "checked_at": "2026-11-23T16:03:45+00:00",
+      "checked_at": "2026-11-26T15:23:14+00:00",
       "status": "ok"
     },
     {
@@ -859,9 +929,12 @@
         "Key differences from server-side rendering ​",
         "Installation ​",
         "API ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:45+00:00",
+      "checked_at": "2026-11-26T15:23:14+00:00",
       "status": "ok"
     },
     {
@@ -887,7 +960,7 @@
         "Readers ​",
         "Writers ​"
       ],
-      "checked_at": "2026-11-23T16:03:46+00:00",
+      "checked_at": "2026-11-26T15:23:14+00:00",
       "status": "ok"
     },
     {
@@ -909,9 +982,12 @@
         "API ​",
         "Recommendation: Set a low duration rest threshold ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:46+00:00",
+      "checked_at": "2026-11-26T15:23:14+00:00",
       "status": "ok"
     },
     {
@@ -932,9 +1008,13 @@
         "linearTiming()",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal",
+        "Company"
       ],
-      "checked_at": "2026-11-23T16:03:46+00:00",
+      "checked_at": "2026-11-26T15:23:15+00:00",
       "status": "ok"
     },
     {
@@ -961,7 +1041,7 @@
         "References ​",
         "See also ​"
       ],
-      "checked_at": "2026-11-23T16:03:46+00:00",
+      "checked_at": "2026-11-26T15:23:15+00:00",
       "status": "ok"
     },
     {
@@ -984,9 +1064,11 @@
         "Boilerplate ​",
         "Example ​",
         "References ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:47+00:00",
+      "checked_at": "2026-11-26T15:23:15+00:00",
       "status": "ok"
     },
     {
@@ -1008,9 +1090,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:47+00:00",
+      "checked_at": "2026-11-26T15:23:15+00:00",
       "status": "ok"
     },
     {
@@ -1033,9 +1118,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:47+00:00",
+      "checked_at": "2026-11-26T15:23:16+00:00",
       "status": "ok"
     },
     {
@@ -1057,9 +1145,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:47+00:00",
+      "checked_at": "2026-11-26T15:23:16+00:00",
       "status": "ok"
     },
     {
@@ -1081,9 +1172,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:49+00:00",
+      "checked_at": "2026-11-26T15:23:16+00:00",
       "status": "ok"
     },
     {
@@ -1105,9 +1199,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:50+00:00",
+      "checked_at": "2026-11-26T15:23:16+00:00",
       "status": "ok"
     },
     {
@@ -1130,9 +1227,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:50+00:00",
+      "checked_at": "2026-11-26T15:23:17+00:00",
       "status": "ok"
     },
     {
@@ -1154,9 +1254,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:51+00:00",
+      "checked_at": "2026-11-26T15:23:17+00:00",
       "status": "ok"
     },
     {
@@ -1179,9 +1282,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:51+00:00",
+      "checked_at": "2026-11-26T15:23:17+00:00",
       "status": "ok"
     },
     {
@@ -1205,9 +1311,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:51+00:00",
+      "checked_at": "2026-11-26T15:23:17+00:00",
       "status": "ok"
     },
     {
@@ -1231,9 +1339,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:52+00:00",
+      "checked_at": "2026-11-26T15:23:18+00:00",
       "status": "ok"
     },
     {
@@ -1257,9 +1367,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:52+00:00",
+      "checked_at": "2026-11-26T15:23:18+00:00",
       "status": "ok"
     },
     {
@@ -1282,9 +1394,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:52+00:00",
+      "checked_at": "2026-11-26T15:23:18+00:00",
       "status": "ok"
     },
     {
@@ -1308,9 +1423,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:52+00:00",
+      "checked_at": "2026-11-26T15:23:18+00:00",
       "status": "ok"
     },
     {
@@ -1333,9 +1450,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:52+00:00",
+      "checked_at": "2026-11-26T15:23:19+00:00",
       "status": "ok"
     },
     {
@@ -1359,9 +1478,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:53+00:00",
+      "checked_at": "2026-11-26T15:23:19+00:00",
       "status": "ok"
     },
     {
@@ -1383,9 +1504,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:53+00:00",
+      "checked_at": "2026-11-26T15:23:19+00:00",
       "status": "ok"
     },
     {
@@ -1408,9 +1532,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:53+00:00",
+      "checked_at": "2026-11-26T15:23:19+00:00",
       "status": "ok"
     },
     {
@@ -1432,9 +1558,12 @@
         "Example ​",
         "API ​",
         "Compatibility ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community",
+        "License & Legal"
       ],
-      "checked_at": "2026-11-23T16:03:53+00:00",
+      "checked_at": "2026-11-26T15:23:19+00:00",
       "status": "ok"
     },
     {
@@ -1457,9 +1586,11 @@
         "API ​",
         "Compatibility ​",
         "Credits ​",
-        "See also ​"
+        "See also ​",
+        "Remotion",
+        "Community"
       ],
-      "checked_at": "2026-11-23T16:03:54+00:00",
+      "checked_at": "2026-11-26T15:23:20+00:00",
       "status": "ok"
     },
     {
@@ -1474,11 +1605,20 @@
       "note": "Official technique documentation discovered online; not an installed or tested editing effect.",
       "mode": "reference",
       "implementation": "research_only",
-      "online_title": null,
-      "online_description": null,
-      "online_headings": [],
-      "checked_at": null,
-      "status": "not_checked"
+      "online_title": "swap() | Remotion",
+      "online_description": "A presentation that swaps scenes with perspective, depth, and a floor reflection.",
+      "online_headings": [
+        "swap() v 4.0.466",
+        "Example ​",
+        "API ​",
+        "Compatibility ​",
+        "Credits ​",
+        "See also ​",
+        "Remotion",
+        "Community"
+      ],
+      "checked_at": "2026-11-26T15:23:20+00:00",
+      "status": "ok"
     },
     {
       "id": "discovered-transitions-presentations-zoom-in-out",
@@ -1493,11 +1633,20 @@
       "note": "Official technique documentation discovered online; not an installed or tested editing effect.",
       "mode": "reference",
       "implementation": "research_only",
-      "online_title": null,
-      "online_description": null,
-      "online_headings": [],
-      "checked_at": null,
-      "status": "not_checked"
+      "online_title": "zoomInOut() | Remotion",
+      "online_description": "A presentation where the outgoing scene zooms in toward the viewer and crossfades into the incoming scene, which then zooms back out from a magnified state.",
+      "online_headings": [
+        "zoomInOut() v 4.0.457",
+        "Example ​",
+        "API ​",
+        "Compatibility ​",
+        "Credits ​",
+        "See also ​",
+        "Remotion",
+        "Community"
+      ],
+      "checked_at": "2026-11-26T15:23:20+00:00",
+      "status": "ok"
     }
   ]
 }
